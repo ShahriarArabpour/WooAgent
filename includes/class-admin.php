@@ -54,13 +54,13 @@ class Admin {
 
 		$this->page_hooks[] = add_submenu_page(
 			'woocommerce',
-			__( 'Draft Copilot', 'woo-agent' ),
-			__( 'Draft Copilot', 'woo-agent' ),
+			__( 'WooAgent', 'woo-agent' ),
+			__( 'WooAgent', 'woo-agent' ),
 			$capability,
 			'wpdcp-draft-copilot',
 			array( $this, 'render_draft_page' )
 		);
-		// Settings is rendered as a tab within the Draft Copilot page.
+		// Settings is rendered as a tab within the WooAgent page.
 	}
 
 	/**
@@ -155,7 +155,7 @@ class Admin {
 		add_settings_error(
 			'wooagent_messages',
 			'wooagent_settings_saved',
-			__( 'Draft Copilot settings saved.', 'woo-agent' ),
+			__( 'WooAgent settings saved.', 'woo-agent' ),
 			'updated'
 		);
 
@@ -265,7 +265,7 @@ class Admin {
 		$settings_url = admin_url( 'admin.php?page=wpdcp-draft-copilot&tab=settings' );
 		?>
 		<div class="wrap wpdcp-wrap">
-			<h1><?php echo esc_html__( 'Draft Copilot', 'woo-agent' ); ?></h1>
+			<h1><?php echo esc_html__( 'WooAgent', 'woo-agent' ); ?></h1>
 
 			<nav class="nav-tab-wrapper woo-nav-tab-wrapper">
 				<a href="<?php echo esc_url( $generate_url ); ?>" class="nav-tab <?php echo 'generate' === $active_tab ? 'nav-tab-active' : ''; ?>">

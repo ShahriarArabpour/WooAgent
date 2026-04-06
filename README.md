@@ -42,7 +42,7 @@ The plugin follows a modular, object-oriented design:
 1. Clone or download this repository.
 2. Upload the folder to your `/wp-content/plugins/woo-agent/` directory.
 3. Activate the plugin through the 'Plugins' menu in WordPress.
-4. Navigate to `WooCommerce > Draft Copilot` (Soon to be renamed to WooAgent in the UI) and insert your OpenRouter API Key.
+4. Navigate to `WooCommerce > WooAgent` and insert your OpenRouter API Key.
 
 ## 🧠 Powered by OpenRouter
 
